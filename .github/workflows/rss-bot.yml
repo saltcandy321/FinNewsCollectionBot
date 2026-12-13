@@ -3,7 +3,6 @@ name: 📡 RSS 财经新闻自动推送
 on:
   schedule:
     - cron: '0 9 * * 0'  # 每周日下午 17:00 (UTC 9:00)
-
   workflow_dispatch:  # 允许手动触发
 
 jobs:
